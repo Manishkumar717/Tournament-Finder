@@ -1,0 +1,166 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(to right, #D96846, #F4A261);
+    color: white;
+    min-height: 100vh;
+}
+
+.title {
+    text-align: center;
+    margin: 25px 15px;
+    font-size: 2.5rem;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+    color: #ffffff;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.3);
+}
+
+.card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    transition: 0.4s;
+    display: block;
+}
+
+.overlay {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    padding: 15px;
+    background: rgba(0,0,0,0.6);
+    transform: translateY(100%);
+    transition: 0.4s;
+    backdrop-filter: blur(5px);
+}
+
+.overlay h3 {
+    margin: 0;
+    font-size: 1.1rem;
+    color: #FFE5D0;
+}
+
+.overlay p {
+    margin: 5px 0 0;
+    font-size: 0.9rem;
+    color: rgba(255,255,255,0.8);
+}
+
+.card:hover img {
+    transform: scale(1.1);
+}
+
+.card:hover .overlay {
+    transform: translateY(0);
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .title {
+        font-size: 2rem;
+    }
+
+    .container {
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 15px;
+        padding: 15px;
+    }
+
+    .card img {
+        height: 200px;
+    }
+}
+
+@media (max-width: 768px) {
+    body {
+        padding-top: 80px;
+    }
+
+    .title {
+        font-size: 1.8rem;
+        margin-top: 70px;
+        margin-bottom: 15px;
+    }
+
+    .container {
+        grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+        gap: 12px;
+        padding: 12px;
+    }
+
+    .card {
+        border-radius: 10px;
+    }
+
+    .card img {
+        height: 160px;
+    }
+
+    .overlay {
+        padding: 12px;
+    }
+
+    .overlay h3 {
+        font-size: 0.95rem;
+    }
+
+    .overlay p {
+        font-size: 0.8rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .title {
+        font-size: 1.5rem;
+        margin: 60px 10px 10px;
+    }
+
+    .container {
+        grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+        gap: 10px;
+        padding: 10px;
+    }
+
+    .card {
+        border-radius: 8px;
+    }
+
+    .card img {
+        height: 120px;
+    }
+
+    .overlay {
+        padding: 10px;
+    }
+
+    .overlay h3 {
+        font-size: 0.8rem;
+    }
+
+    .overlay p {
+        font-size: 0.7rem;
+        display: none;
+    }
+}

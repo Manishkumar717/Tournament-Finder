@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tournament Fixtures</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="fixture-header">
+  <div class="header-content">
+    <button onclick="goBack()" class="back-btn">
+      <i class="ri-arrow-left-line"></i>
+      Back
+    </button>
+    <h1><i class="ri-calendar-event-line"></i> Tournament Fixtures</h1>
+    <div class="header-decoration"></div>
+  </div>
+</header>
+
+<main class="fixture-container">
+  <div id="fixtureList" class="fixtures-grid">
+    <!-- Fixtures will be populated here -->
+  </div>
+
+  <div id="noFixtures" class="no-fixtures" style="display: none;">
+    <i class="ri-calendar-check-line"></i>
+    <h3>No fixtures available</h3>
+    <p>Check back later for upcoming matches!</p>
+  </div>
+</main>
+
+<script src="fixture.js"></script>
+
+</body>
+</html>

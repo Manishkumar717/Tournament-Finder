@@ -1,0 +1,367 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>T-Finder - Discover Local Sports Tournaments</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+</head>
+<body >
+    
+  
+<div id="loader">
+  <div class="spinner"></div>
+  <h2>Loading T-Finder...</h2>
+</div>
+
+
+    <main id="website">
+       
+
+       <div class="post">
+        
+        <h2>Register Your Team</h2>
+       <form id="teamForm">
+
+<label class="input-group">
+<i class="ri-team-line icon"></i>
+<input id="teamName" type="text" placeholder="Team Name" required>
+</label>
+
+<label class="input-group">
+<i class="ri-user-line icon"></i>
+<input id="captainName" type="text" placeholder="Captain Name" required>
+</label>
+<div id="playersContainer">
+  <div class="player">
+    <input type="text" placeholder="Player Name" class="pname">
+    <input type="number" placeholder="Age" class="page">
+    <input type="text" placeholder="Photo URL" class="pphoto">
+  </div>
+</div>
+
+<button type="button" onclick="addPlayer()">+ Add Player</button>
+
+<label class="input-group">
+<i class="ri-mail-line icon"></i>
+<input id="email" type="email" placeholder="Enter your Email" required>
+</label>
+
+<label class="input-group">
+<i class="ri-phone-line icon"></i>
+<input id="mobile" type="number" placeholder="Enter your Mobile Number" required>
+</label>
+
+<div class="button-group">
+<button type="submit" class="submit-btn">Submit </button>
+</div>
+
+</form>
+        <button type="button" class="cancel-btn-top"> <i class="ri-close-line"></i></button>
+       </div>
+
+        <div class="navbar">
+            
+            <h2>T-FINDER</h2>
+            <div class="links">
+            <a id="newsbtn" href="#">Letest News</a>
+            <a id="cn" href="#">Contact</a>
+            <a href="#">About</a>
+            <a href="#" id="find1" >
+                <select name="Find Tournament" id="find">
+                <option  value="all sport" disabled selected hidden>Find Tournament</option>
+                <option value="All sports">All sports</option>
+                <option value="cricket">cricket</option>
+                <option value="football">football</option>
+                 <option value="Kabbadi">Kabbadi</option>
+                 <option value="badminton">badminton</option>
+            </select>
+                </a>
+
+            <button id="logoutBtn">Logout</button>
+           
+            </div>
+            
+        </div>
+        <div class="about">
+            <div id="newsposter" class="poster">
+                <p>** SRGI Football Cup 2025 Registration Open Now-Entry Fee: ₹500 | Teams Limit: 16</p>
+            </div>
+           
+            <p class="line">
+                “Discover and explore the most popular <span class="highlight">Local sports</span>in your area.”
+            </p>
+            
+
+           <div class="badges">
+            <div class="badge">500+ Tournament</div>
+            <div class="badge">1000+ Players</div>
+            <div class="badge">Daily updates</div>
+           </div>
+       
+           <div class="here">
+            <h3>Here👉</h3>
+           </div>
+
+            
+  <div class="box">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSe15drsE_VLRBthV3JCnFn_wqe_O0iMEEBdw&s" alt="">
+     <h3>CRICKET</h3>
+     <p>Mind Power</p>
+  </div> 
+
+  <div class="box1">
+    <img src="https://img.lovepik.com/free-png/20210919/lovepik-ink-splashing-football-png-image_400310287_wh1200.png" alt="">
+     <h3>FOOTBAL</h3>
+     <p>Foot Power</p>
+  </div>
+
+  <div class="box2">
+    <img src="https://t4.ftcdn.net/jpg/14/51/62/13/360_F_1451621364_4mFzRkm8Im3coP7MdM97PHaNSsMMQqNp.jpg" alt="">
+     <h3>KABBADI</h3>
+     <p>Body Power</p>
+  </div>
+  
+        </div>
+           <div class="card-container" id="cardContainer">   
+        <div class="matches">
+
+         
+
+            <h1>Upcoming Tournament</h1>
+            <div id="Registration"></div>
+            
+            <div class="card cricket" >
+                <div class="cards">
+                    <div class="image-box">
+                      <img src="https://images.vexels.com/media/users/3/240076/isolated/preview/0e6c0d8799dc06d116bd376820a6b091-cricket-bat-player-cut-out.png" alt="">
+                        <div class="overlay" onclick="openPage()">
+                           <span>See Details</span>
+                             </div>
+                    </div>
+                    
+                    <h1>CRICKET</h1>
+                    
+                    <h3>Lucknow premier league 2025</h3>
+                    <h4><span>Vanue:</span> SR Collage Stadium,Lucknow</h4>
+                    <h4  class="deadline" data-date="2026-12-12T16:00:00">
+                        <span>Date & Time: </span>12 Dec 2026,4:00 PM</h4>
+                        <h4>
+                        <span>Entry fees :</span> 500 per Team</h4>
+                    <button  class="register"  data-tournament="Lucknow premier league 2025" data-game="cricket" > Register</button>
+                </div>
+                
+            </div>
+             <div class="card football" >
+                <div class="cards">
+                    <div class="image-box">
+                        <img src="https://images.unsplash.com/photo-1570498839593-e565b39455fc?q=80&w=735&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="">
+                         <div class="overlay" onclick="football()">
+    <span>See Details</span>
+  </div>
+                    </div>
+                    
+                    <h1>FOOTBALL</h1>
+                    <h3>Lucknow premier league 2025</h3>
+                    <h4><span>Vanue:</span> SR Collage Stadium,Lucknow</h4>
+                    <h4  class="deadline" data-date="2027-12-12T16:00:00">
+                        <span>Date & Time: </span>12 Dec 2026,4:00 PM</h4>
+                    <h4><span>Entry fees :</span> 500 per Team</h4>
+                    <button class="register" data-tournament="Lucknow premier league 2025" data-game="football">Register</button>
+                </div>
+               
+            </div>
+             <div class="card Kabbadi" >
+                <div class="cards">
+                    <div class="image-box">
+                         <div class="overlay" onclick="kabbadi()">
+    <span>See Details</span>
+  </div>
+                   
+                    <img src="https://mir-s3-cdn-cf.behance.net/projects/max_808/7129af57741691.Y3JvcCw4ODEsNjg5LDI4LDIx.png" alt="">
+                     </div>
+                    <h1>KABBADI</h1>
+                    <h3>Lucknow premier league 2025</h3>
+                    <h4><span>Vanue:</span> SR Collage Stadium,Lucknow</h4>
+                    <h4  class="deadline" data-date="2026-12-12T16:00:00"><span>Date & Time: </span>12 Dec 2026,4:00 PM</h4>
+                    <h4><span>Entry fees :</span> 500 per Team</h4>
+                    <button class="register" data-tournament="Lucknow premier league 2025" data-game="kabbadi">Register</button>
+                </div>
+                
+            </div>
+             <div class="card badminton" >
+                <div class="cards">
+                    <div class="image-box">
+
+                      <div class="overlay" onclick="badminton()">
+    <span>See Details</span>
+  </div>
+                    <img src="https://images.unsplash.com/photo-1595220427358-8cf2ce3d7f89?q=80&w=1176&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="">
+                   </div>
+                    <h1>BADMINTON</h1>
+                    <h3>Lucknow premier league 2025</h3>
+                    <h4><span>Vanue:</span> SR Collage Stadium,Lucknow</h4>
+                    <h4  class="deadline" data-date="2025-12-12T16:00:00">
+                        <span>Date & Time: </span>12 Dec 2025,4:00 PM</h4>
+                    <h4><span>Entry fees :</span> 500 per Team</h4>
+                    
+                    <button class="register" data-tournament="Lucknow premier league 2025" data-game="badminton">Register</button>
+
+                    
+                </div>
+  
+            </div>
+                        
+        <button id="completed">Completed Matches</button>
+         <button id="completed1">See images</button>
+         <button id="viewFixtureBtn">View Fixtures</button>
+         <button id="viewTeamsBtn">Registerd Teams</button>
+       
+         
+        
+        
+        
+       
+        
+    </div>
+    </div>
+    <div class="newtournament">
+      <div class="newtournament-content">
+        <div class="newtournament-header">
+          <h2>🏆 Create Your Tournament</h2>
+          <p>Launch your own tournament and showcase your sports event to thousands of players and teams</p>
+        </div>
+
+        <div class="newtournament-cards">
+          <div class="tournament-card">
+            <i class="ri-team-line"></i>
+            <h3>Easy Setup</h3>
+            <p>Create a tournament in minutes with our intuitive form. No technical knowledge required!</p>
+          </div>
+          <div class="tournament-card">
+            <i class="ri-earth-line"></i>
+            <h3>Reach More Players</h3>
+            <p>Get your event in front of thousands of local players and teams looking to participate</p>
+          </div>
+          <div class="tournament-card">
+            <i class="ri-bar-chart-line"></i>
+            <h3>Track Progress</h3>
+            <p>Monitor registrations, manage teams, and track tournament progress in real-time</p>
+          </div>
+        </div>
+
+        <div class="newtournament-buttons">
+          <button class="tournament-btn tournament-btn-primary" onclick="openForm()">
+            <i class="ri-add-line"></i> Create New Tournament
+          </button>
+         
+        </div>
+
+        <div class="form-popup" id="formPopup">
+          <div class="form-box">
+           
+            <h2>Add Tournament</h2>
+
+            <input type="text" id="game" placeholder="Game Name">
+            <input type="text" id="title" placeholder="Tournament Title">
+            <input type="text" id="venue" placeholder="Venue">
+            <input type="datetime-local" id="date">
+            <input type="text" id="fees" placeholder="Entry Fees">
+            <input type="text" id="image" placeholder="Image URL">
+
+            <button onclick="submitForm()" class="form-submit-btn">Submit</button>
+            <button onclick="closeForm()" class="form-cancel-btn">Close</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="fixture-form" style="display: none;">
+  <h2>Create Match (Manual)</h2>
+
+  <input type="text" id="team1" placeholder="Team 1">
+  <input type="text" id="team2" placeholder="Team 2">
+  <input type="time" id="matchTime">
+
+  <button onclick="createMatch()">Add Match</button>
+</div>
+
+
+    
+
+       <div id="contact">
+        <h1>For More Information</h1>
+        <form id="form1" action="https://formspree.io/f/mpwvlvgb" method="post">
+               <label>
+                <input name="name" type="text" placeholder="enter your full name">
+               </label>
+               <label>
+                <input name="email" type="email" placeholder="enter your email">
+               </label>
+               <label>
+                <input name="address" type="text" placeholder="enter your massage">
+               </label>
+               <button>Submit</button>
+        </form>
+        <p id="status"></p>
+
+        <div class="note">
+        <p>Note:- You can also contact us to get your Tournament showcased</p>
+        </div>
+       </div>
+
+       <div id="social-media">
+       <p>Let's connect with our socials</p>
+       <div class="socials">
+        <a href="https://www.instagram.com/accounts/login/?hl=en" target="_blank">
+       <i class="ri-instagram-fill"></i>
+       </a>
+       <a href="https://www.linkedin.com/in/manish-kumar-951502243/" target="_blank">
+           <i class="ri-linkedin-box-fill"></i>
+       </a>
+
+       <a href="https://github.com/Manishkumar717" target="_blank" >
+     <i class="ri-github-fill"></i>
+     </a>
+        </div>
+       </div>
+
+
+     
+
+    </main>
+
+<script>
+(async function(){
+
+    try {
+        const res = await fetch("http://localhost:3000/api/auth/get-me", {
+            method: "GET",
+            credentials: "include"
+        });
+
+        if (!res.ok) {
+            
+            window.location.href = "login.html";
+        } else {
+            
+            document.getElementById("website").style.display = "block";
+            document.getElementById("loader").style.display = "none";
+        }
+
+    } catch (err) {
+        window.location.href = "login.html";
+    }
+
+})();
+</script>
+ <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js" integrity="sha512-NcZdtrT77bJr4STcmsGAESr06BYGE8woZdSdEgqnpyqac7sugNO+Tr4bGwGF3MsnEkGKhU2KL2xh6Ec+BqsaHA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js" integrity="sha512-P2IDYZfqSwjcSjX0BKeNhwRUH8zRPGlgcWl5n6gBLzdi4Y5/0O4zaXrtO4K9TZK6Hn1BenYpKowuCavNandERg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<script    src="script.js"></script>
+
+</body>
+</html>
